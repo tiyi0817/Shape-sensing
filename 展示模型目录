@@ -1,0 +1,9 @@
+train58 300代1e-4
+train60 50代1e-5
+train62 相对误差损失
+train89 曲率加权损失
+train78 消融实验alltrue
+train82 无预训练模型
+train85 有预训练模型
+
+head3_tail3
